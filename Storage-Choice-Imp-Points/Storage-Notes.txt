@@ -1,31 +1,32 @@
-1.Storage = SQL and No-SQL
+Storage Options
+===============
 
-2. SQL Dbs
-MySQL
-SqLite
-Postgesql
-Oracle
-MS-SQL-Server
-CockroachDB
-MariaDB
-Amazon Redshift (Cloud based offering)
+SQL Databases
+-------------
+- MySQL
+- SQLite
+- PostgreSQL
+- Oracle
+- Microsoft SQL Server
+- CockroachDB
+- MariaDB
+- Amazon Redshift (cloud-based)
 
-3. No-Sql Dbs
+NoSQL Databases
+---------------
 
-Types:
-Key-Value Db
-Document Db
-Wide Column family Db
-Graph Db
+Key-value
+- Redis
+- AWS DynamoDB
 
-Key-Value
-= Redis and AWS DynamoDB
+Document
+- MongoDB
+- AWS DocumentDB
 
-Document Db
-= MongoDb and AWS DocumentDB
+Wide-column
+- Cassandra
+- AWS Keyspaces
 
-Wide Column Family Db
-= Casandra Db and AWS Keyspaces
-
-Graph Db
-= Neo4j and AWS Neptune
+Graph
+- Neo4j
+- AWS Neptune
