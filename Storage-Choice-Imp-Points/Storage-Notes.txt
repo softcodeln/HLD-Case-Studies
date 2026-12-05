@@ -10,23 +10,18 @@ SQL Databases
 - Microsoft SQL Server
 - CockroachDB
 - MariaDB
-- Amazon Redshift (cloud-based)
 
 NoSQL Databases
 ---------------
 
 Key-value
 - Redis
-- AWS DynamoDB
 
 Document
 - MongoDB
-- AWS DocumentDB
 
 Wide-column
 - Cassandra
-- AWS Keyspaces
 
 Graph
 - Neo4j
-- AWS Neptune
