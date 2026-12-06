@@ -1,0 +1,6 @@
+Redis
+
+1. It's a No-SQL Storage DB.
+2. Key-Value DB.
+3. Redis is In-Memory DB [RAM].
+4. We can optional add Durability on top of Redis using RDB [Redis Database] or AOF [Append Only File].
