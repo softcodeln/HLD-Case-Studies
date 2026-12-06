@@ -4,7 +4,6 @@ Storage Options
 SQL Databases
 -------------
 - MySQL
-- SQLite
 - PostgreSQL
 - Oracle
 - Microsoft SQL Server
